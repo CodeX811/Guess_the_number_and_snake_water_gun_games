@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snake water gun game </title>
+</head>
+<body>
+    
+    <script>
+        let userscore=0;
+        let compscore=0;
+        const element=["S","W","G"];
+        let totalround=prompt("how many rounds you want to play");
+        let i =0;
+        while(i<totalround){
+            let input = prompt("enter S , W , G to make a choice");
+            let comp = element[Math.floor(Math.random() * element.length)];
+            if(input===comp){
+                console.log("DRAW");
+            }
+            else if(input==="S" && comp==="G"){
+                console.log("computer won! Gun shoots the snake");
+                compscore++;
+            }
+            else if(input==="G" && comp==="S"){
+                console.log("input won! Gun shoots the snake");
+                userscore++;
+            }
+            else if(input==="S" && comp==="W"){
+                console.log("input won! Snake Drinks the Water");
+                userscore++;
+            }
+            else if(input==="W" && comp==="S"){
+                console.log("computer won! Snake Drinks the Water");
+                compscore++;
+            }
+            else if(input==="W" && comp==="G"){
+                console.log("input won! Water shrinks the gun");
+                userscore++;
+            }
+            else if(input==="G" && comp==="W"){
+                console.log("computer won! Water shrinks the gun");
+                compscore++;
+            }
+            else{
+                console.log("wrong input reload to play the game ");
+            }
+
+            i++;
+
+        }
+        console.log("Your Score:\n " + userscore + "\n" + "Computer Score: \n" + compscore);
+        if(userscore<compscore){
+            console.log("computer wons the game");
+        }
+        else{
+            console.log("user won the game ");
+        }
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="container text-green-900 bg-black">
+        <p>Hello World This is tailwind css</p>
+    </div>
+</body>
+<script>
+    
+let a,b;
+do{
+ a= prompt("Enter the number to play the game");
+ b= Math.floor(Math.random()*100);
+
+if(a==b){
+    alert("You win");
+}
+else if(a<b){
+    alert("Too low");
+}
+else if(a>b){
+    alert("Too high");
+}
+else{
+    alert("Invalid input");
+}}while(a==b);
+</script>
+</html>
